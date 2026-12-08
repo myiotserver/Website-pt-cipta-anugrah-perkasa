@@ -1,0 +1,15 @@
+{
+  "note": "Foto beranda diunduh dari Unsplash (Unsplash License: boleh diunduh dan dipakai, termasuk di situs). Diperkecil ke maks. 1500 px, WebP. Dilihat 8 Des 2026.",
+  "photos": {
+    "hero-office-buildings": {
+      "file": "hero-office-buildings.webp",
+      "source": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab",
+      "credit": "Fotografer belum tercatat; cek halaman foto di Unsplash"
+    },
+    "hero-factory-line": {
+      "file": "hero-factory-line.webp",
+      "source": "https://images.unsplash.com/photo-1717386255773-1e3037c81788",
+      "credit": "Homa Appliances (Unsplash)"
+    }
+  }
+}

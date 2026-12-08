@@ -106,3 +106,41 @@ if (slideGroups.length && 'IntersectionObserver' in window && !window.matchMedia
     [...group.children].forEach((tile) => slideObserver.observe(tile));
   });
 }
+
+// Home hero slideshow: auto-advances, pauses on hover/focus or hidden tab, no autoplay with reduced motion.
+const slideshow = document.querySelector('.hero-slideshow');
+if (slideshow) {
+  const slides = slideshow.querySelectorAll('.hero-slide');
+  const dots = slideshow.querySelectorAll('.hero-dots button');
+  const interval = Number(slideshow.dataset.interval) || 6000;
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let current = 0;
+  let timer = null;
+
+  const show = (index) => {
+    current = (index + slides.length) % slides.length;
+    slides.forEach((slide, i) => {
+      const active = i === current;
+      slide.classList.toggle('is-active', active);
+      if (active) slide.removeAttribute('aria-hidden'); else slide.setAttribute('aria-hidden', 'true');
+    });
+    dots.forEach((dot, i) => {
+      dot.classList.toggle('is-active', i === current);
+      if (i === current) dot.setAttribute('aria-current', 'true'); else dot.removeAttribute('aria-current');
+    });
+  };
+  const stop = () => { clearInterval(timer); timer = null; };
+  const start = () => {
+    if (reduceMotion || slides.length < 2) return;
+    stop();
+    timer = setInterval(() => show(current + 1), interval);
+  };
+
+  dots.forEach((dot, i) => dot.addEventListener('click', () => { show(i); start(); }));
+  slideshow.addEventListener('mouseenter', stop);
+  slideshow.addEventListener('mouseleave', start);
+  slideshow.addEventListener('focusin', stop);
+  slideshow.addEventListener('focusout', start);
+  document.addEventListener('visibilitychange', () => (document.hidden ? stop() : start()));
+  start();
+}
