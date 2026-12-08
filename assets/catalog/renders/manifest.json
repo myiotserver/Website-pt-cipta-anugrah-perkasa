@@ -49,35 +49,35 @@
   },
   "danfoss-fc102": {
     "source_file": "Danfoss-FC102.png",
-    "source": "Nextcloud Photos/Asset Render - PT CAP",
+    "source": "Dikirim pemilik (CAP) pada 8 Des 2026",
     "original_size": "2304x1728",
-    "delivered": "2026-12-06",
+    "delivered": "2026-12-08",
     "type": "AI render (not a product photo)",
-    "catalog_size": "1000x750 WebP (master full-size on Nextcloud)"
+    "catalog_size": "1000x750 WebP"
   },
   "danfoss-fc202": {
     "source_file": "Danfoss-FC202.png",
-    "source": "Nextcloud Photos/Asset Render - PT CAP",
+    "source": "Dikirim pemilik (CAP) pada 8 Des 2026",
     "original_size": "2304x1728",
-    "delivered": "2026-12-06",
+    "delivered": "2026-12-08",
     "type": "AI render (not a product photo)",
-    "catalog_size": "1000x750 WebP (master full-size on Nextcloud)"
+    "catalog_size": "1000x750 WebP"
   },
   "danfoss-fc280": {
     "source_file": "Danfoss-FC280.png",
-    "source": "Nextcloud Photos/Asset Render - PT CAP",
+    "source": "Dikirim pemilik (CAP) pada 8 Des 2026",
     "original_size": "2304x1728",
-    "delivered": "2026-12-06",
+    "delivered": "2026-12-08",
     "type": "AI render (not a product photo)",
-    "catalog_size": "1000x750 WebP (master full-size on Nextcloud)"
+    "catalog_size": "1000x750 WebP"
   },
   "danfoss-fc302": {
     "source_file": "Danfoss-FC302.png",
-    "source": "Nextcloud Photos/Asset Render - PT CAP",
+    "source": "Dikirim pemilik (CAP) pada 8 Des 2026",
     "original_size": "2304x1728",
-    "delivered": "2026-12-06",
+    "delivered": "2026-12-08",
     "type": "AI render (not a product photo)",
-    "catalog_size": "1000x750 WebP (master full-size on Nextcloud)"
+    "catalog_size": "1000x750 WebP"
   },
   "danfoss-mcd500": {
     "source_file": "Danfoss-MCD500.png",
@@ -246,5 +246,21 @@
     "delivered": "2026-12-06",
     "type": "AI render (not a product photo)",
     "catalog_size": "1000x750 WebP (master full-size on Nextcloud)"
+  },
+  "danfoss-ic2": {
+    "source_file": "Danfoss-iC2.png",
+    "source": "Dikirim pemilik (CAP) pada 8 Des 2026",
+    "original_size": "2304x1728",
+    "delivered": "2026-12-08",
+    "type": "AI render (not a product photo)",
+    "catalog_size": "1000x750 WebP"
+  },
+  "danfoss-mcd600": {
+    "source_file": "Danfoss-MCD600.png",
+    "source": "Dikirim pemilik (CAP) pada 8 Des 2026",
+    "original_size": "2304x1728",
+    "delivered": "2026-12-08",
+    "type": "AI render (not a product photo)",
+    "catalog_size": "1000x750 WebP"
   }
 }

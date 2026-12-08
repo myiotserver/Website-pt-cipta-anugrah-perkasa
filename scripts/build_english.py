@@ -20,12 +20,12 @@ EN_BLOCKS = {
     'produk/portofolio.html': ('catalog-download', '''      <aside class="catalog-download" aria-labelledby="catalog-download-title">
         <div class="catalog-download-icon" aria-hidden="true">PDF</div>
         <div class="catalog-download-text">
-          <h2 id="catalog-download-title">Product Catalogue 2026</h2>
+          <h2 id="catalog-download-title">Product Catalogue 2027</h2>
           <p>All world-class brands in one document · 41 pages · PDF, about 15 MB</p>
         </div>
         <div class="catalog-download-actions">
-          <a class="catalog-download-button" href="../../assets/catalog/cap-product-catalog-en.pdf" download="CAP-Product-Catalogue-2026-EN.pdf">Download catalogue <span aria-hidden="true">↓</span></a>
-          <a class="catalog-download-alt" href="../../assets/catalog/cap-product-catalog-id.pdf" download="CAP-Katalog-Produk-2026-ID.pdf" hreflang="id">Indonesian version (ID)</a>
+          <a class="catalog-download-button" href="../../assets/catalog/cap-product-catalog-en.pdf" download="CAP-Product-Catalogue-2027-EN.pdf">Download catalogue <span aria-hidden="true">↓</span></a>
+          <a class="catalog-download-alt" href="../../assets/catalog/cap-product-catalog-id.pdf" download="CAP-Katalog-Produk-2027-ID.pdf" hreflang="id">Indonesian version (ID)</a>
         </div>
       </aside>
 '''),

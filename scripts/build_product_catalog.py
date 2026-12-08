@@ -21,7 +21,6 @@ import shutil
 import subprocess
 import sys
 import tempfile
-from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -32,7 +31,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'assets' / 'catalog'
 PHOTOS = OUT / 'photos'
 RENDERS = OUT / 'renders'
-YEAR = date.today().year
+YEAR = 2027  # catalogue edition year (update when the new edition is issued)
 
 UI = {
     'id': {
@@ -42,7 +41,7 @@ UI = {
         'key_features': 'Fitur utama', 'specs': 'Data teknis', 'apps': 'Aplikasi', 'overview': 'Seri dalam katalog ini',
         'official': 'Referensi resmi', 'source': 'Sumber data', 'page': 'Halaman',
         'inquiry': 'Panduan permintaan penawaran', 'contact': 'Hubungi kami',
-        'illus': 'Ilustrasi CAP, bukan foto produk', 'render': 'Render CAP, bukan foto produk', 'head_office': 'Kantor Pusat — Jakarta', 'branch': 'Kantor Cabang — Semarang',
+        'illus': 'Ilustrasi CAP, bukan foto produk', 'render': 'Ilustrasi produk', 'head_office': 'Kantor Pusat — Jakarta', 'branch': 'Kantor Cabang — Semarang',
         'phone': 'Telepon', 'email': 'Email', 'footer': 'PT Cipta Anugrah Perkasa · Katalog Produk',
         'about_title': 'Mitra otomasi yang dapat diandalkan',
         'about_text': ['PT Cipta Anugrah Perkasa bergerak dalam solusi otomasi industri dan komersial. Dengan lokasi di Jakarta dan Semarang, kami mendukung kebutuhan berbagai sektor, mulai dari HVAC dan manufaktur hingga pengolahan air, tekstil, makanan & minuman, serta otomotif.',
@@ -69,7 +68,7 @@ UI = {
         'key_features': 'Key features', 'specs': 'Technical data', 'apps': 'Applications', 'overview': 'Series in this catalogue',
         'official': 'Official reference', 'source': 'Data source', 'page': 'Page',
         'inquiry': 'Quotation request guide', 'contact': 'Contact us',
-        'illus': 'CAP illustration, not a product photo', 'render': 'CAP render, not a product photo', 'head_office': 'Head Office — Jakarta', 'branch': 'Branch Office — Semarang',
+        'illus': 'CAP illustration, not a product photo', 'render': 'Product illustration', 'head_office': 'Head Office — Jakarta', 'branch': 'Branch Office — Semarang',
         'phone': 'Phone', 'email': 'Email', 'footer': 'PT Cipta Anugrah Perkasa · Product Catalogue',
         'about_title': 'Your reliable partner in automation',
         'about_text': ['PT Cipta Anugrah Perkasa provides industrial and commercial automation solutions. From our locations in Jakarta and Semarang we support a wide range of sectors, from HVAC and manufacturing to water treatment, textiles, food & beverage, and automotive.',
@@ -364,7 +363,7 @@ def page_cover(lang, n, ctx):
 <rect x="174" y="217" width="13" height="13" transform="rotate(45 180.5 223.5)" fill="#EC3223"/>
 <rect x="193" y="236" width="8" height="8" transform="rotate(45 197 240)" fill="none" stroke="#ffffff" stroke-width=".6"/>
 </svg>
-<div class="logo"><img src="{asset_uri('Logo only.jpg')}" alt="CAP"><div><span class="cname">PT CIPTA ANUGRAH PERKASA</span><span class="ctag">Your reliable partner in automation</span></div></div>
+<div class="logo"><img src="{asset_uri('assets/icons/Logo Company only.jpg')}" alt="CAP"><div><span class="cname">PT CIPTA ANUGRAH PERKASA</span><span class="ctag">Your reliable partner in automation</span></div></div>
 <div class="yr">{"EDISI" if lang == "id" else "EDITION"} {YEAR}</div>
 <div class="title"><div class="kicker">{u["subtitle"]}</div><h1>{u["title"]} <em>{YEAR}</em></h1></div>
 <div class="arts">{arts}</div><div class="meta">{meta}</div><div class="logos">{logos}</div></section>'''
@@ -454,7 +453,7 @@ def page_back(lang, n, ctx):
     off = ''.join(f'<div class="office"><h3>{t}</h3><p>{a}</p><dl><dt>{u["phone"]}</dt><dd>{p}</dd><dt>{u["email"]}</dt><dd>{e}</dd></dl></div>' for t, a, p, e in offices)
     return f'''<section class="page back"><div class="band"></div><div class="inner"><div class="kicker" style="color:#EC3223">{u["contact"]}</div><h2>{"Mari diskusikan kebutuhan Anda." if lang == "id" else "Let’s discuss your requirements."}</h2>
 <div class="offices">{off}</div><p class="disc">{html.escape(u["disclaimer"])}</p>
-<div class="sign"><div class="sl"><img src="{asset_uri('Logo only.jpg')}" alt="CAP"><div><b>PT CIPTA ANUGRAH PERKASA</b><i>Your reliable partner in automation</i></div></div><div class="sr">{u["title"]} {YEAR}</div></div></div></section>'''
+<div class="sign"><div class="sl"><img src="{asset_uri('assets/icons/Logo Company only.jpg')}" alt="CAP"><div><b>PT CIPTA ANUGRAH PERKASA</b><i>Your reliable partner in automation</i></div></div><div class="sr">{u["title"]} {YEAR}</div></div></div></section>'''
 
 
 def build_html(lang):
