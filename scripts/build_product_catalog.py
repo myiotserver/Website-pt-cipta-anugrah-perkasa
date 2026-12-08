@@ -387,7 +387,9 @@ def page_map(lang, n, ctx):
     head = ''.join(f'<th>{html.escape(c)}</th>' for c in u['cats'])
     rows = []
     for b in BRANDS:
-        cells = ''.join(f'<td>{"<span class=dot></span>" if i in COVERAGE[b["key"]] else "<span class=\"dot o\"></span>"}</td>' for i in range(len(u['cats'])))
+        filled_dot = '<span class=dot></span>'
+        empty_dot = '<span class="dot o"></span>'
+        cells = ''.join(f'<td>{filled_dot if i in COVERAGE[b["key"]] else empty_dot}</td>' for i in range(len(u['cats'])))
         rows.append(f'<tr><td>{logo_box(b)}<span class="nm">{html.escape(b["name"])}</span></td>{cells}</tr>')
     names = {s['id']: (tr(s['name'], lang), ctx['series'][s['id']]) for b in BRANDS for s in b['series']}
     sel_rows = ''.join(f'<tr><td>{html.escape(r)}</td><td>{"".join(f"<span class=chip>{html.escape(names[i][0])} <i>{names[i][1]:02d}</i></span>" for i in ids)}</td></tr>' for r, ids in zip(u['sel_rows'], SELECTOR))
@@ -482,7 +484,10 @@ def build_html(lang):
 
 def find_chrome():
     candidates = [os.environ.get('CHROME')]
-    candidates += [shutil.which(n) for n in ('chromium', 'chromium-browser', 'google-chrome', 'google-chrome-stable')]
+    candidates += [shutil.which(n) for n in (
+        'chromium', 'chromium-browser', 'google-chrome', 'google-chrome-stable',
+        'msedge', 'msedge.exe',
+    )]
     home = Path.home() / '.cache' / 'ms-playwright'
     candidates += sorted(glob.glob(str(home / 'chromium_headless_shell-*/chrome-headless-shell-linux64/chrome-headless-shell')), reverse=True)
     candidates += sorted(glob.glob(str(home / 'chromium-*/chrome-linux64/chrome')), reverse=True)
