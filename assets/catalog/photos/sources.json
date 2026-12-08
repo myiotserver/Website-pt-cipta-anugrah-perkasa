@@ -1,0 +1,80 @@
+{
+  "note": "Foto resmi vendor yang diunduh dari halaman/CDN publik pada 5 Des 2026. Hak cipta foto tetap pada pemiliknya; gunakan dengan izin vendor atau sesuai ketentuan media kit mereka sebelum publikasi.",
+  "photos": {
+    "nord-geared": {
+      "file": "nord-geared.webp",
+      "source": "https://media.nord.com/res/1210x726-WEBP/ (NORD geared motors, nord.com)",
+      "match": "seri"
+    },
+    "nord-maxxdrive": {
+      "file": "nord-maxxdrive.webp",
+      "source": "https://media.nord.com/res/1210x726-WEBP/ (NORD gear units, nord.com)",
+      "match": "kategori terdekat"
+    },
+    "nord-motors": {
+      "file": "nord-motors.webp",
+      "source": "https://media.nord.com/res/1210x726-WEBP/ (NORD motors, nord.com)",
+      "match": "kategori terdekat"
+    },
+    "nord-electronics": {
+      "file": "nord-electronics.webp",
+      "source": "https://media.nord.com/res/1210x726-WEBP/ (NORDAC drive electronics, nord.com)",
+      "match": "kategori terdekat"
+    },
+    "wika-23250": {
+      "file": "wika-23250.png",
+      "source": "https://www.wika.com/media/Images/Header_Teaser_MM_738x410/Products/Pressure/pressuregauges_en_co_rs_w738_h415_image.png",
+      "match": "kategori terdekat (pressure gauge)"
+    },
+    "wika-tr10c": {
+      "file": "wika-tr10c.png",
+      "source": "https://www.wika.com/media/Images/Header_Teaser_MM_738x410/Products/Temperature/resistancethermometers_en_co_rs_w738_h415_image.png",
+      "match": "kategori terdekat (resistance thermometer)"
+    },
+    "autonics-prfdk": {
+      "file": "autonics-prfdk.webp",
+      "source": "https://www.autonics.com/web/2023/06/30/0/12/45/08-ProximitySensors-PRF.webp",
+      "match": "kategori terdekat (PRF proximity)"
+    },
+    "autonics-bts": {
+      "file": "autonics-bts.webp",
+      "source": "https://www.autonics.com/web/2026/06/17/5/11/40/BTS_main.webp",
+      "match": "seri"
+    },
+    "autonics-tm": {
+      "file": "autonics-tm.webp",
+      "source": "https://www.autonics.com/web/2026/02/12/2/45/35/TN.webp",
+      "match": "seri lain (TN), bukan TM persis"
+    },
+    "siemens-s71500": {
+      "file": "siemens-s71500.jpg",
+      "source": "https://images.sw.cdn.siemens.com/siemens-disw-assets/public/23k8Wui4luHAqHBRdToEzT/en-US/simatic-s7-1500-product-tc-1200x600.jpg",
+      "match": "seri"
+    },
+    "vega-swing": {
+      "file": "vega-swing.webp",
+      "source": "https://www.vega.com/-/media/images/products/sensors/f-swing63-vibrationsgrenzschalter-vegaswing63-gewinde.png (VEGASWING 63, versi ulir; halaman https://www.vega.com/en/products/product-catalog/switching/vibration/vegaswing-63, diunduh 6 Des 2026)",
+      "match": "seri (VEGASWING 63)"
+    },
+    "vega-bar": {
+      "file": "vega-bar.webp",
+      "source": "https://www.vega.com/-/media/images/products/sensors/devices2020/f-vegabar-28-du-m.png (VEGABAR 28, ulir G½; halaman https://www.vega.com/en/products/product-catalog/pressure/process-pressure/vegabar-28, diunduh 6 Des 2026)",
+      "match": "seri (VEGABAR 28)"
+    },
+    "vega-flex": {
+      "file": "vega-flex.webp",
+      "source": "https://www.vega.com/-/media/images/products/sensors/f-fx81-gefuehrtes-radar-tdr-vegaflex81-fuellstand-trennschicht-fluessigkeit-flansch.png (VEGAFLEX 81, flensa; halaman https://www.vega.com/en/products/product-catalog/level/guided-wave-radar/vegaflex-81, diunduh 6 Des 2026)",
+      "match": "seri (VEGAFLEX 81)"
+    },
+    "lapp-classic110": {
+      "file": "lapp-classic110.webp",
+      "source": "https://products.lappgroup.com/typo3temp/assets/setu_products/OELFLEX_1119752_PRODUCT_3_66f971faa218ea666be2c7cea5c000829df1039d.jpeg (halaman ÖLFLEX CLASSIC 110, products.lappgroup.com, 6 Des 2026; 400×400 px)",
+      "match": "seri"
+    },
+    "lapp-skintop-msm": {
+      "file": "lapp-skintop-msm.webp",
+      "source": "https://products.lappgroup.com/typo3temp/assets/setu_products/53112083_SKINTOP_MS-M_40X1_5_PLUS_V0001_c6be1607ce0aef8c5bd6f6a9dc8db760ed68894a.jpeg (halaman SKINTOP MS-M, products.lappgroup.com, 6 Des 2026; 400×400 px)",
+      "match": "seri"
+    }
+  }
+}

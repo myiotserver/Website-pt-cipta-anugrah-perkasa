@@ -1,0 +1,98 @@
+[
+  {
+    "file": "danfoss.png",
+    "page": "https://brand.danfoss.com/",
+    "url": "https://media.ffycdn.net/eu/danfoss/hEKQyE8YFi2gwKsP6GNo.png",
+    "note": "Aset PNG yang direferensikan portal brand Danfoss; file asli tanpa crop URL.",
+    "retrieved": "2026-11-11",
+    "sha256": "634a65e73f22f5e994b90a4ee3e75997c6720445f55596a22fc5819d7c906264"
+  },
+  {
+    "file": "festo.svg",
+    "page": "https://www.festo.com.cn/",
+    "url": "https://www.festo.com.cn/media/fox/frontend/img/svg/logo_blue.svg",
+    "note": "Logo header situs Festo China.",
+    "retrieved": "2026-11-11",
+    "sha256": "da540f815f86018e1b9247c0d321877bde08226f35d33e45468caf7efb55e869"
+  },
+  {
+    "file": "standard-pump.png",
+    "page": "https://standardpump.com/",
+    "url": "https://unibloctech.com/wp-content/uploads/STD-pump-logo-website.png",
+    "note": "Logo Standard Pump dari halaman brand Unibloc.",
+    "retrieved": "2026-11-11",
+    "sha256": "bf858bacc7578eca1f56d2c7dd749b451e3d0f6c7a65776f539ee76d7cf5eb47"
+  },
+  {
+    "file": "standart-pompa.png",
+    "page": "https://www.standartpompa.com/en/",
+    "url": "https://www.standartpompa.com/en/images/logo/logo.png",
+    "note": "Logo resmi Standart Pompa dari situs yang diberikan pengguna; artwork putih transparan ditampilkan di atas latar header abu-abu gelap yang mengikuti situs sumber.",
+    "retrieved": "2026-11-12",
+    "sha256": "52036680d7da0d54687a195d480628995da97ff9e8a6eef8076a1c09d66bbe44"
+  },
+  {
+    "file": "marelli-motori.svg",
+    "page": "https://www.marellimotori.com/",
+    "url": "https://www.marellimotori.com/",
+    "note": "SVG inline logo header diekstrak tanpa perubahan path atau warna; versi putih ditampilkan pada panel gelap.",
+    "retrieved": "2026-11-11",
+    "sha256": "97a5ca2328c33f46aafdfdc8c9a5ff985351017a75e799223f6011b14d9b1cad"
+  },
+  {
+    "file": "siemens.png",
+    "page": "https://press.siemens.com/global/en",
+    "url": "https://press.siemens.com/profiles/c2_base/modules/c2cms_instance_logo/assets/sag-logo.png",
+    "note": "Logo header Siemens Press.",
+    "retrieved": "2026-11-11",
+    "sha256": "15e94796aa5b26bdf767ad581cfa156727d6a2d68a488371a6c25b87d3c3b285"
+  },
+  {
+    "file": "bliiot.png",
+    "page": "https://github.com/Beilai-Technology/Bliiot-Documentation-Library",
+    "url": "https://raw.githubusercontent.com/Beilai-Technology/Bliiot-Documentation-Library/main/docs/assets/images/钡铼技术英文logo.png",
+    "note": "Logo yang dikonfigurasi oleh mkdocs.yml repositori dokumentasi BLIIOT / Beilai Technology. Situs utama masih 403.",
+    "retrieved": "2026-11-11",
+    "sha256": "b279887fb52cea76ed0f52bcff12114028584d88273540d1dfa96ff3c58eb2b1"
+  },
+  {
+    "file": "wika.svg",
+    "page": "https://commons.wikimedia.org/wiki/File:WIKA_Logo.svg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/WIKA_Logo.svg",
+    "note": "Logo WIKA SVG dari Commons. Metadata berkas menyatakan public domain; atribusi pada Commons tercatat Unknown author.",
+    "retrieved": "2026-11-12",
+    "sha256": "ea9208ac6f8cf668d751dafb6e9dc6720d1410fce168b3e950340ec39558dcd3"
+  },
+  {
+    "file": "nord.png",
+    "page": "https://www.nord.com/en/home-id.jsp",
+    "url": "https://www.nord.com/media/images/img_logo/nord_logo.png",
+    "note": "Logo raster yang dirujuk metadata logo halaman resmi NORD.",
+    "retrieved": "2026-11-12",
+    "sha256": "33960192e778300a22fd1699212a8a50143882d7974309537b71f47ee36cb364"
+  },
+  {
+    "file": "autonics.svg",
+    "page": "https://www.autonics.com/id/main",
+    "url": "https://www.autonics.com/main_renewal/img/header/logo.svg",
+    "note": "Logo SVG header yang digunakan halaman utama resmi Autonics.",
+    "retrieved": "2026-11-12",
+    "sha256": "cb5dad74cdffeea63490cb9ceefaed793c4ec15c84ac2891d19d92749aa7fad3"
+  },
+  {
+    "file": "vega.svg",
+    "page": "https://www.vega.com/en-us",
+    "url": "https://www.vega.com/img/logo/logo-with-claim.svg",
+    "note": "Logo SVG VEGA dengan claim, dirujuk langsung oleh halaman utama resmi.",
+    "retrieved": "2026-11-12",
+    "sha256": "a2170f1d74fea27f9b88ea7ab2f235bf50f728915b6931df0ca09e745049197d"
+  },
+  {
+    "file": "lapp.svg",
+    "page": "https://products.lappgroup.com/online-catalogue.html",
+    "url": "https://products.lappgroup.com/_assets/6130e8f553858737b1120435df12e747/Images/logo_lapp.svg",
+    "note": "Logo SVG dari header katalog online resmi LAPP; file asli tanpa perubahan.",
+    "retrieved": "2026-12-06",
+    "sha256": "5b9a58edca84ddb0f838646e63d3235b188a8325737ecd40623e53de6c072fd7"
+  }
+]

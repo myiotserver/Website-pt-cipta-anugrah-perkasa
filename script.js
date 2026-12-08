@@ -1,0 +1,108 @@
+const menuButton = document.querySelector('.menu-toggle');
+const navigation = document.querySelector('#main-nav');
+const languageLinks = document.querySelectorAll('[data-language]');
+const language = document.documentElement.lang === 'en' ? 'en' : 'id';
+const preferenceKey = 'cap-language';
+
+function saveLanguage(value) {
+  try {
+    localStorage.setItem(preferenceKey, value);
+  } catch {
+    // Static language links still work when browser storage is unavailable.
+  }
+}
+
+function menuLabel(isOpen) {
+  if (language === 'en') return isOpen ? 'Close menu' : 'Open menu';
+  return isOpen ? 'Tutup menu' : 'Buka menu';
+}
+
+function closeMenu() {
+  menuButton.setAttribute('aria-expanded', 'false');
+  menuButton.setAttribute('aria-label', menuLabel(false));
+  navigation.classList.remove('is-open');
+}
+
+menuButton.addEventListener('click', () => {
+  const isOpen = menuButton.getAttribute('aria-expanded') !== 'true';
+  menuButton.setAttribute('aria-expanded', String(isOpen));
+  menuButton.setAttribute('aria-label', menuLabel(isOpen));
+  navigation.classList.toggle('is-open', isOpen);
+});
+
+navigation.querySelectorAll('a').forEach((link) => {
+  link.addEventListener('click', closeMenu);
+});
+
+languageLinks.forEach((link) => {
+  // Both translations retain the same section IDs.
+  const destination = new URL(link.href);
+  destination.search = window.location.search;
+  destination.hash = window.location.hash;
+  link.href = destination.href;
+  link.addEventListener('click', () => saveLanguage(link.dataset.language));
+});
+
+// An English URL is explicit. Remember it; apply a saved English choice on
+// subsequent visits to an Indonesian URL, using its matching English page.
+let preferredLanguage;
+try {
+  preferredLanguage = localStorage.getItem(preferenceKey);
+} catch {
+  preferredLanguage = null;
+}
+if (language === 'id' && preferredLanguage === 'en') {
+  const englishLink = document.querySelector('[data-language="en"]');
+  if (englishLink) window.location.replace(englishLink.href);
+} else {
+  saveLanguage(language);
+}
+
+window.addEventListener('pageshow', () => {
+  // A page restored from the back/forward cache becomes the active choice.
+  saveLanguage(language);
+  closeMenu();
+});
+
+document.querySelector('#year').textContent = new Date().getFullYear();
+
+// Tile brand di beranda muncul per baris saat halaman digulir ke bawah.
+const productGrid = document.querySelector('#produk .catalog-grid');
+if (productGrid && 'IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const tiles = [...productGrid.children];
+  productGrid.classList.add('js-reveal');
+  const revealObserver = new IntersectionObserver((entries) => {
+    // Kumpulkan baris (berdasarkan offsetTop) yang masuk viewport pada batch ini.
+    const rows = [...new Set(entries.filter((entry) => entry.isIntersecting).map((entry) => entry.target.offsetTop))].sort((a, b) => a - b);
+    rows.forEach((top, rowIndex) => {
+      tiles
+        .filter((tile) => tile.offsetTop === top && !tile.classList.contains('is-revealed'))
+        .forEach((tile) => {
+          tile.style.animationDelay = `${rowIndex * 120}ms`;
+          tile.classList.add('is-revealed');
+          revealObserver.unobserve(tile);
+        });
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  tiles.forEach((tile) => revealObserver.observe(tile));
+}
+
+// Tile di bagian System Integrator (portofolio) masuk dari kanan, satu per satu.
+const slideGroups = document.querySelectorAll('#system-integrator .integrator-gallery, #system-integrator .case-steps');
+if (slideGroups.length && 'IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const slideObserver = new IntersectionObserver((entries) => {
+    entries
+      .filter((entry) => entry.isIntersecting)
+      .map((entry) => entry.target)
+      .sort((a, b) => (a.offsetTop - b.offsetTop) || (a.offsetLeft - b.offsetLeft))
+      .forEach((tile, index) => {
+        tile.style.animationDelay = `${index * 110}ms`;
+        tile.classList.add('is-revealed');
+        slideObserver.unobserve(tile);
+      });
+  }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+  slideGroups.forEach((group) => {
+    group.classList.add('js-reveal-slide');
+    [...group.children].forEach((tile) => slideObserver.observe(tile));
+  });
+}
