@@ -1,26 +1,6 @@
 {
   "note": "Foto resmi vendor yang diunduh dari halaman/CDN publik pada 5 Des 2026. Hak cipta foto tetap pada pemiliknya; gunakan dengan izin vendor atau sesuai ketentuan media kit mereka sebelum publikasi.",
   "photos": {
-    "nord-geared": {
-      "file": "nord-geared.webp",
-      "source": "https://media.nord.com/res/1210x726-WEBP/ (NORD geared motors, nord.com)",
-      "match": "seri"
-    },
-    "nord-maxxdrive": {
-      "file": "nord-maxxdrive.webp",
-      "source": "https://media.nord.com/res/1210x726-WEBP/ (NORD gear units, nord.com)",
-      "match": "kategori terdekat"
-    },
-    "nord-motors": {
-      "file": "nord-motors.webp",
-      "source": "https://media.nord.com/res/1210x726-WEBP/ (NORD motors, nord.com)",
-      "match": "kategori terdekat"
-    },
-    "nord-electronics": {
-      "file": "nord-electronics.webp",
-      "source": "https://media.nord.com/res/1210x726-WEBP/ (NORDAC drive electronics, nord.com)",
-      "match": "kategori terdekat"
-    },
     "wika-23250": {
       "file": "wika-23250.png",
       "source": "https://www.wika.com/media/Images/Header_Teaser_MM_738x410/Products/Pressure/pressuregauges_en_co_rs_w738_h415_image.png",

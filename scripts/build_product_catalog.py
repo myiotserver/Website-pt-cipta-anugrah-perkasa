@@ -93,14 +93,14 @@ UI = {
 # Brand × category coverage for the portfolio map (indices into UI['cats']).
 COVERAGE = {
     'danfoss': [0], 'festo': [2, 0], 'standart-pompa': [1], 'marelli': [0], 'siemens': [3],
-    'bliiot': [6, 3], 'wika': [5], 'nord': [0], 'autonics': [4, 3], 'vega': [5, 4], 'lapp': [7],
+    'bliiot': [6, 3], 'wika': [5], 'autonics': [4, 3], 'vega': [5, 4], 'lapp': [7],
 }
 # Series ids per application row of the quick selector (order = UI 'sel_rows').
 SELECTOR = [
     ['danfoss-fc102', 'sp-eco-snl', 'sp-th-cdlf', 'sp-snk-ulfm', 'bliiot-bl190', 'lapp-servo2yslcy'],
     ['danfoss-fc202', 'sp-sds', 'sp-smv', 'vega-puls6x', 'vega-bar', 'bliiot-s272', 'lapp-skintop-msm'],
-    ['danfoss-fc280', 'danfoss-fc302', 'festo-dsbc', 'festo-cmmt', 'siemens-s71200g2', 'nord-geared', 'autonics-tm', 'autonics-bts', 'lapp-classic110', 'lapp-fd810'],
-    ['marelli-bn', 'marelli-cm', 'wika-23250', 'wika-tr10c', 'vega-flex', 'nord-maxxdrive', 'lapp-unitronic-pb'],
+    ['danfoss-fc280', 'danfoss-fc302', 'festo-dsbc', 'festo-cmmt', 'siemens-s71200g2', 'autonics-tm', 'autonics-bts', 'lapp-classic110', 'lapp-fd810'],
+    ['marelli-bn', 'marelli-cm', 'wika-23250', 'wika-tr10c', 'vega-flex', 'lapp-unitronic-pb'],
     ['bliiot-bl101', 'bliiot-bl102', 'siemens-s71500', 'siemens-et200sp', 'lapp-etherline-pn'],
 ]
 COVER_ARTS = ['vfd', 'pump_endsuction', 'plc_modular', 'gearmotor', 'radar', 'gauge']

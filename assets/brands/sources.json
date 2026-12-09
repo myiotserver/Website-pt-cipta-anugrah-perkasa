@@ -64,14 +64,6 @@
     "sha256": "ea9208ac6f8cf668d751dafb6e9dc6720d1410fce168b3e950340ec39558dcd3"
   },
   {
-    "file": "nord.png",
-    "page": "https://www.nord.com/en/home-id.jsp",
-    "url": "https://www.nord.com/media/images/img_logo/nord_logo.png",
-    "note": "Logo raster yang dirujuk metadata logo halaman resmi NORD.",
-    "retrieved": "2026-11-12",
-    "sha256": "33960192e778300a22fd1699212a8a50143882d7974309537b71f47ee36cb364"
-  },
-  {
     "file": "autonics.svg",
     "page": "https://www.autonics.com/id/main",
     "url": "https://www.autonics.com/main_renewal/img/header/logo.svg",
