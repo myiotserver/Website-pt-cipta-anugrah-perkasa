@@ -41,7 +41,7 @@ UI = {
         'key_features': 'Fitur utama', 'specs': 'Data teknis', 'apps': 'Aplikasi', 'overview': 'Seri dalam katalog ini',
         'official': 'Referensi resmi', 'source': 'Sumber data', 'page': 'Halaman',
         'inquiry': 'Panduan permintaan penawaran', 'contact': 'Hubungi kami',
-        'illus': 'Ilustrasi CAP, bukan foto produk', 'render': 'Ilustrasi produk', 'head_office': 'Kantor Pusat — Jakarta', 'branch': 'Kantor Cabang — Semarang',
+        'illus': 'Ilustrasi CAP, bukan foto produk', 'render': 'Ilustrasi produk', 'head_office': 'Kantor Pusat — Jakarta', 'branch': 'Kantor Cabang & Workshop — Semarang',
         'phone': 'Telepon', 'email': 'Email', 'footer': 'PT Cipta Anugrah Perkasa · Katalog Produk',
         'about_title': 'Mitra otomasi yang dapat diandalkan',
         'about_text': ['PT Cipta Anugrah Perkasa bergerak dalam solusi otomasi industri dan komersial. Dengan lokasi di Jakarta dan Semarang, kami mendukung kebutuhan berbagai sektor, mulai dari HVAC dan manufaktur hingga pengolahan air, tekstil, makanan & minuman, serta otomotif.',
@@ -68,7 +68,7 @@ UI = {
         'key_features': 'Key features', 'specs': 'Technical data', 'apps': 'Applications', 'overview': 'Series in this catalogue',
         'official': 'Official reference', 'source': 'Data source', 'page': 'Page',
         'inquiry': 'Quotation request guide', 'contact': 'Contact us',
-        'illus': 'CAP illustration, not a product photo', 'render': 'Product illustration', 'head_office': 'Head Office — Jakarta', 'branch': 'Branch Office — Semarang',
+        'illus': 'CAP illustration, not a product photo', 'render': 'Product illustration', 'head_office': 'Head Office — Jakarta', 'branch': 'Branch Office & Workshop — Semarang',
         'phone': 'Phone', 'email': 'Email', 'footer': 'PT Cipta Anugrah Perkasa · Product Catalogue',
         'about_title': 'Your reliable partner in automation',
         'about_text': ['PT Cipta Anugrah Perkasa provides industrial and commercial automation solutions. From our locations in Jakarta and Semarang we support a wide range of sectors, from HVAC and manufacturing to water treatment, textiles, food & beverage, and automotive.',
@@ -181,7 +181,7 @@ h3 { font-size: 13.5pt; font-weight: 700; }
 .cover .arts svg, .cover .arts img { width: 92%; height: 92%; object-fit: contain; }
 .cover .meta { position: absolute; left: 15mm; right: 15mm; bottom: 44mm; }
 .cover .meta b { display: block; font-size: 16pt; color: #ffffff; letter-spacing: -.01em; }
-.cover .logos { position: absolute; left: 15mm; right: 15mm; bottom: 12mm; display: grid; grid-template-columns: repeat(6, 1fr); gap: 2.5mm; background: #ffffff; border-radius: 3mm; padding: 3mm; box-shadow: 0 1mm 4mm rgba(0,0,0,.18); }
+.cover .logos { position: absolute; left: 15mm; right: 15mm; bottom: 12mm; display: grid; grid-template-columns: repeat(5, 1fr); gap: 2.5mm; background: #ffffff; border-radius: 3mm; padding: 3mm; box-shadow: 0 1mm 4mm rgba(0,0,0,.18); }
 .cover .logos div { height: 11mm; border-radius: 1.5mm; display: flex; align-items: center; justify-content: center; padding: 2mm 2.5mm; border: .3mm solid #e3e6e9; }
 .cover .logos img { max-width: 100%; max-height: 100%; object-fit: contain; }
 .cover .yr { position: absolute; right: 15mm; top: 17mm; font-size: 9pt; font-weight: 700; color: #2f3237; letter-spacing: .1em; }
@@ -449,7 +449,7 @@ def page_inquiry(lang, n, ctx):
 def page_back(lang, n, ctx):
     u = UI[lang]
     offices = [
-        (u['head_office'], 'Jl. Pinang Merah Blok P No. 14<br>Jakarta Timur 13420 – Indonesia', '021 29360030', 'csr01@cap-indonesia.co.id'),
+        (u['head_office'], 'Gedung Office 8<br>Jl. Jenderal Sudirman, Lt. 18-A<br>Sudirman Central Business District (SCBD)<br>Kav. 52-53, Senayan, Kebayoran Baru, Jakarta', '021 29360030', 'csr01@cap-indonesia.co.id'),
         (u['branch'], 'Komp. Graha Padma, Jl. Padma Boulevard Blok AA1 No. 16<br>Semarang Barat – 50145', '024-7692-8962', 'csr02@cap-indonesia.co.id'),
     ]
     off = ''.join(f'<div class="office"><h3>{t}</h3><p>{a}</p><dl><dt>{u["phone"]}</dt><dd>{p}</dd><dt>{u["email"]}</dt><dd>{e}</dd></dl></div>' for t, a, p, e in offices)
