@@ -76,7 +76,6 @@ const contentRevealGroups = [
   { selector: '.partners > .section-kicker, .partners > #partners-title, .partners > .partner-marquee' },
   { selector: '.principles > .section-kicker, .principles > .principle-grid' },
   { selector: '.contact > div' },
-  { selector: '.footer > *' },
 ];
 
 if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
