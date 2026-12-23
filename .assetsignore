@@ -1,0 +1,12 @@
+# Publikasikan hanya file situs (daftar yang sama dengan Dockerfile).
+/*
+!/index.html
+!/style.css
+!/brand.css
+!/products.css
+!/script.js
+!/favicon.ico
+!/site.webmanifest
+!/assets
+!/en
+!/produk
