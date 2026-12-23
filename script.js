@@ -66,6 +66,38 @@ window.addEventListener('pageshow', () => {
 
 document.querySelector('#year').textContent = new Date().getFullYear();
 
+// Reveal main page content as it enters the viewport.
+const contentRevealGroups = [
+  { selector: '.hero-copy' },
+  { selector: '.intro > .section-kicker, .intro > .intro-content, .intro > .intro-aside' },
+  { selector: '.offerings > .section-heading' },
+  { selector: '.offerings .service-row', stagger: 220 },
+  { selector: '.catalog > .section-heading, .catalog > .catalog-note' },
+  { selector: '.partners > .section-kicker, .partners > #partners-title, .partners > .partner-marquee' },
+  { selector: '.principles > .section-kicker, .principles > .principle-grid' },
+  { selector: '.contact > div' },
+  { selector: '.footer > *' },
+];
+
+if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const contentObserver = new IntersectionObserver((entries) => {
+    entries
+      .filter((entry) => entry.isIntersecting)
+      .forEach((entry) => {
+        entry.target.classList.add('is-content-visible');
+        contentObserver.unobserve(entry.target);
+      });
+  }, { threshold: 0.12, rootMargin: '0px 0px -36px 0px' });
+
+  contentRevealGroups.forEach(({ selector, stagger = 100 }) => {
+    [...document.querySelectorAll(selector)].forEach((element, index) => {
+      element.classList.add('content-reveal');
+      element.style.setProperty('--content-reveal-delay', `${index * stagger}ms`);
+      contentObserver.observe(element);
+    });
+  });
+}
+
 // Tile brand di beranda muncul per baris saat halaman digulir ke bawah.
 const productGrid = document.querySelector('#produk .catalog-grid');
 if (productGrid && 'IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
