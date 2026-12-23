@@ -69,7 +69,7 @@ document.querySelector('#year').textContent = new Date().getFullYear();
 // Reveal main page content as it enters the viewport.
 const contentRevealGroups = [
   { selector: '.hero-copy' },
-  { selector: '.intro > .section-kicker, .intro > .intro-content, .intro > .intro-aside' },
+  { selector: '.about > .about-media, .about > .about-copy' },
   { selector: '.offerings > .section-heading' },
   { selector: '.offerings .service-row', stagger: 220 },
   { selector: '.catalog > .section-heading, .catalog > .catalog-note' },
